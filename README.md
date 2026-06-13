@@ -1,7 +1,7 @@
 
 # blackXmask Academy
 
-Welcome to **blackXmask Academy** — an interactive cybersecurity and Linux learning platform designed for beginners and aspiring ethical hackers.
+Welcome to **blackXmask Academy** an interactive cybersecurity and Linux learning platform designed for beginners and aspiring ethical hackers.
 
 Our platform provides hands-on learning through structured labs, challenges, XP system, rankings, and certification — similar to platforms like Hack The Box, but focused on beginners and guided learning.
 
